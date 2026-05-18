@@ -1,0 +1,35 @@
+.form-container {
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-col {
+  flex: 1;
+}
+
+.range-input {
+  width: 100%;
+  margin-top: 0.5rem;
+  accent-color: var(--accent-primary);
+}
+
+.submit-btn {
+  margin-top: 1rem;
+  width: 100%;
+}
